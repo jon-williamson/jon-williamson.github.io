@@ -7,28 +7,28 @@ title: What's New
 ---
 <br/>
 
-__Events__:
+__Events__
 
 [**Manchester online seminars on Evidential Pluralism**](/mosep) 
 <br/><br/>
 
-__Research projects__:
+__Research projects__
 
 [**Interdisciplinary Systematic Review: mechanistic evidence and epistemic justice**](https://research.manchester.ac.uk/en/projects/interdisciplinary-systematic-review-mechanistic-evidence-and-epis) (UKRI 2025-27)
 
 [**EBL+: New philosophical foundations for evidence-based law**](/projects/eblplus) (Leverhulme Trust 2023-26)
 <br/><br/>
 
-__Monographs__:
+__Monographs__
 
 Coming soon:
 
-<center>
-<p><a href="https://www.routledge.com/New-Philosophical-Foundations-for-Evidence-Based-Law/Trofimov-Williamson/p/book/9781041135050"><img class="wp-image-2222 alignnone" src="images/EBL.jpg" alt="" height="170" /></a><a href="https://global.oup.com/academic/product/inductive-logic-9780198918448?q=inductive%20logic%20a%20bayesian%20approach&lang=en&cc=gb#"><img class="wp-image-1649 alignnone" src="images/IL-ABA.jpg" alt="" height="170" /></a></p>
-</center>
+
+<p><a href="https://www.routledge.com/New-Philosophical-Foundations-for-Evidence-Based-Law/Trofimov-Williamson/p/book/9781041135050"><img class="wp-image-2222 alignnone" src="images/EBL.jpg" alt="" height="200" /></a> <a href="https://global.oup.com/academic/product/inductive-logic-9780198918448?q=inductive%20logic%20a%20bayesian%20approach&lang=en&cc=gb#"><img class="wp-image-1649 alignnone" src="images/IL-ABA.jpg" alt="" height="200" /></a></p>
 
 
-__Collection__:
+
+__Collection__
 
 [**New Directions for Evidential Pluralism**](https://link.springer.com/collections/jjafcdeecf), co-edited with Saúl Pérez González. 
 
@@ -36,7 +36,7 @@ Please submit your paper by 30 June 2027.
 <br/><br/>
 
 
-**Articles**:
+**Articles**
 
 <span style="color: #800000">Alexandra Trofimov and Jon Williamson: </span><strong><a title="Can Evidential Pluralism, a philosophical theory of causal inquiry, say anything useful about how to conduct an evidence synthesis? In previous work, we suggested that it can, providing a proof-of-concept review of face-mask mandates as an illustration (Trofimov and Williamson 2025). Trisha Greenhalgh (2026) put forward some criticisms of this approach to evidence synthesis, however. In this commentary, we clarify the contribution of Evidential Pluralism and respond to Greenhalgh’s criticisms.">Evidential Pluralism in Evidence Synthesis</a></strong>, <em>Philosophy of Medicine</em> 7(1), 2026.  <a href="https://philmed.pitt.edu/philmed/article/view/377/122"><img class="alignnone" src="/images/openaccess.jpg" alt="" width="44" height="16" border="0" /><img class="alignnone" src="/images/acrobat.gif" alt="" width="16" height="16" border="0" /></a> <!--  <a href="/publications/documents/IBE-Bayesianism.pdf"><img class="alignnone" src="images/acrobat.gif" alt="" width="16" height="16" border="0" /></a> --> Doi <a href="https://doi.org/10.5195/pom.2026.377">10.5195/pom.2026.377</a>.
 
