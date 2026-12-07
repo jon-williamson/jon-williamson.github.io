@@ -25,7 +25,7 @@ Coming soon:
 
 
 <p><a href="https://www.routledge.com/New-Philosophical-Foundations-for-Evidence-Based-Law/Trofimov-Williamson/p/book/9781041135050"><img class="wp-image-2222 alignnone" src="images/EBL.jpg" alt="" height="200" /></a> <a href="https://global.oup.com/academic/product/inductive-logic-9780198918448?q=inductive%20logic%20a%20bayesian%20approach&lang=en&cc=gb#"><img class="wp-image-1649 alignnone" src="images/IL-ABA.jpg" alt="" height="200" /></a></p>
-<br/><br/>
+<br/>
 
 
 __Collection__
